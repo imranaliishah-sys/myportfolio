@@ -1,0 +1,61 @@
+/* portfolio-website/css/style.css */
+
+/* Custom Smooth Animation Keyframes */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Animation Classes to use in HTML */
+.animate-fade-in {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.animation-delay-200 {
+    animation-delay: 200ms;
+}
+
+.animation-delay-400 {
+    animation-delay: 400ms;
+}
+
+/* Card Hover Zoom & Glow Effects */
+.premium-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.premium-card:hover {
+    transform: translateY(-6px) scale(1.02);
+    border-color: rgba(45, 212, 191, 0.4); /* Teal glow border */
+    box-shadow: 0 10px 30px -10px rgba(45, 212, 191, 0.15);
+}
+
+/* Hamburger to Cross (X) Transformation Logic */
+.hamburger-line {
+    transition: all 0.3s ease-in-out;
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: #94a3b8; /* slate-400 */
+    margin: 5px auto;
+}
+
+/* Jab 'active' class add hogi to lines transform ho jayan gi */
+.mobile-menu-active .line1 {
+    transform: translateY(7px) rotate(45deg);
+    background-color: #2dd4bf; /* teal-400 */
+}
+
+.mobile-menu-active .line2 {
+    opacity: 0;
+}
+
+.mobile-menu-active .line3 {
+    transform: translateY(-7px) rotate(-45deg);
+    background-color: #2dd4bf; /* teal-400 */
+}
